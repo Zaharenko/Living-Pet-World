@@ -1,0 +1,1 @@
+Living Pet World is a personal experimental project. It reads WHOOP data (sleep, recovery, cycles, workouts) only for the account owner, stores it locally, does not share it with third parties, and does not send raw health metrics to AI services. To delete your data or disconnect, contact anton.zaharenko@gmail.com.
